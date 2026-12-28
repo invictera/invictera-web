@@ -87,7 +87,7 @@
 <div class="page-wrap">
   <p class="page-eyebrow">Mobile Applications &amp; Website</p>
   <h1 class="page-title">Privacy Policy</h1>
-  <p class="page-date">Last Updated: September 2026 &nbsp;·&nbsp; Invictera LLC</p>
+  <p class="page-date">Last Updated: December 2026 &nbsp;·&nbsp; Invictera LLC</p>
 
   <div class="scope-note">
     <strong>Scope of this document.</strong> This Privacy Policy applies to Invictera's mobile applications and the invictera.com website. Client engagements are governed by their own statements of work and are outside the scope of this policy.
@@ -97,8 +97,9 @@
   <p>Invictera's mobile applications are engineered with a strict, privacy-first architecture. Our advanced learning algorithms, including the Knowledge Decay Engine and Bayesian Knowledge Tracing models, process your performance telemetry <strong>locally on your device</strong>.</p>
   <p>We use Apple's CloudKit to securely sync your professional study progress (quiz scores, flashcard states, and mastery probabilities) across your devices.</p>
   <ul>
-    <li><strong>Anonymous Identity:</strong> We link your iCloud User Record ID with RevenueCat to provide a seamless, account-free subscription experience.</li>
-    <li><strong>Designed not to collect PII:</strong> The apps do not ask for your name, email address, physical location or biometric data.</li>
+    <li><strong>Account-Free Identity:</strong> We share an ID based on your iCloud account (your iCloud User Record ID) with RevenueCat, so your subscription works without an account. It does not contain your name or email address.</li>
+    <li><strong>Designed not to collect PII:</strong> The apps do not ask for your name, email address, physical location or biometric data. Your approximate location (such as city and country) may be estimated from your internet connection for usage analytics.</li>
+    <li><strong>Your Choice:</strong> In version 4.0.0 and later of our privacy and AI governance exam apps, you can turn off usage analytics in Settings with the "Share anonymous data usage" switch.</li>
     <li><strong>Local Storage:</strong> All synced study data stays within your personal iCloud account and is subject to Apple's enterprise security practices.</li>
   </ul>
 
@@ -117,12 +118,12 @@
       <tr>
         <td>RevenueCat</td>
         <td>Subscription status and entitlement management</td>
-        <td>Anonymous app-user identifier only</td>
+        <td>An ID based on your iCloud account, and your subscription purchase history</td>
       </tr>
       <tr>
         <td>PostHog</td>
-        <td>Anonymous product telemetry, crash reports, and usage diagnostics (session length, feature usage)</td>
-        <td>No personally identifiable information</td>
+        <td>Product analytics and error reports</td>
+        <td>App usage, quiz scores, purchase events, error codes and approximate location, under a random ID (in versions before 4.0.0, an ID based on your iCloud account). No name or email address</td>
       </tr>
       <tr>
         <td>Apple</td>
